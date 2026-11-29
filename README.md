@@ -60,3 +60,4 @@ Each invocation starts a fresh trace; reusing a trace path replaces its previous
 ## Output and limitations
 
 The structured result uses `success`, `needs_clarification`, or `unable_to_plan`. It includes trip dates and travelers, daily weather, schedule and meals, selected flight and lodging, category costs, total, budget, and remaining amount. Clarifications include a question; failures include a reason. Amounts are calculated and validated in integer cents. All travel listings, weather, meals, and estimates are mock data; the application does not book travel or provide live availability, routing, or currency conversion.
+
