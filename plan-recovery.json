@@ -1,0 +1,92 @@
+{
+  "status": "success",
+  "destination": "China",
+  "start_date": "2027-06-12",
+  "end_date": "2027-06-14",
+  "currency": "EUR",
+  "travelers": 1,
+  "days": [
+    {
+      "date": "2027-06-12",
+      "weather": {
+        "source": "mock",
+        "description": "Warm and partly cloudy (mock forecast)"
+      },
+      "schedule": [
+        {
+          "start": "09:00",
+          "end": "11:00",
+          "activity_id": "chn-hutong",
+          "activity": "Beijing hutong walk"
+        },
+        {
+          "start": "12:00",
+          "end": "15:00",
+          "activity_id": "chn-forbidden-city",
+          "activity": "Forbidden City"
+        }
+      ],
+      "meals": "Mock meal ideas: Yogurt and fruit breakfast, market salad lunch, vegetable tart dinner. Dietary requests noted: vegetarian; restaurant compliance is not verified.",
+      "daily_cost_cents": 9400
+    },
+    {
+      "date": "2027-06-13",
+      "weather": {
+        "source": "mock",
+        "description": "Sunny with light breeze (mock forecast)"
+      },
+      "schedule": [
+        {
+          "start": "09:00",
+          "end": "12:00",
+          "activity_id": "chn-summer-palace",
+          "activity": "Summer Palace"
+        },
+        {
+          "start": "13:00",
+          "end": "15:00",
+          "activity_id": "chn-temple",
+          "activity": "Temple of Heaven"
+        }
+      ],
+      "meals": "Mock meal ideas: Egg breakfast, cheese and tomato lunch, mushroom risotto dinner. Dietary requests noted: vegetarian; restaurant compliance is not verified.",
+      "daily_cost_cents": 10600
+    },
+    {
+      "date": "2027-06-14",
+      "weather": {
+        "source": "mock",
+        "description": "Cloudy afternoon (mock forecast)"
+      },
+      "schedule": [],
+      "meals": "Mock meal ideas: Yogurt and fruit breakfast, market salad lunch, vegetable tart dinner. Dietary requests noted: vegetarian; restaurant compliance is not verified.",
+      "daily_cost_cents": 4600
+    }
+  ],
+  "flight": {
+    "id": "chn-pek-value",
+    "description": "Return flight Prague–Beijing, value fare",
+    "outbound_departure_time": "10:35",
+    "return_departure_time": "21:10",
+    "total_cost_cents": 58000
+  },
+  "lodging": {
+    "id": "chn-outer-1",
+    "name": "Haidian Garden Stay (mock offer)",
+    "area": "outer",
+    "travelers_covered": 1,
+    "total_cost_cents": 29000
+  },
+  "cost_breakdown_cents": {
+    "flights": 58000,
+    "lodging": 29000,
+    "activities": 10800,
+    "food": 8400,
+    "local_transport": 5400
+  },
+  "total_cost_cents": 111600,
+  "budget_cents": 120000,
+  "remaining_cents": 8400,
+  "clarification_question": null,
+  "reason": null
+}

@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "destination": "Japan",
+  "start_date": "2027-05-08",
+  "end_date": "2027-05-10",
+  "currency": "EUR",
+  "travelers": 1,
+  "days": [
+    {
+      "date": "2027-05-08",
+      "weather": {
+        "source": "mock",
+        "description": "Mild spring weather (mock forecast)"
+      },
+      "schedule": [
+        {
+          "start": "09:00",
+          "end": "11:00",
+          "activity_id": "jpn-walk",
+          "activity": "Asakusa historic district walk"
+        },
+        {
+          "start": "12:00",
+          "end": "15:00",
+          "activity_id": "jpn-museum",
+          "activity": "Tokyo National Museum"
+        }
+      ],
+      "meals": "Mock meal ideas: Fruit breakfast, market lunch, and a local-style dinner.",
+      "daily_cost_cents": 7200
+    },
+    {
+      "date": "2027-05-09",
+      "weather": {
+        "source": "mock",
+        "description": "Partly sunny (mock forecast)"
+      },
+      "schedule": [
+        {
+          "start": "09:00",
+          "end": "11:00",
+          "activity_id": "jpn-garden",
+          "activity": "Shinjuku Gyoen Garden"
+        }
+      ],
+      "meals": "Mock meal ideas: Bakery breakfast, café lunch, and a seasonal dinner.",
+      "daily_cost_cents": 4500
+    },
+    {
+      "date": "2027-05-10",
+      "weather": {
+        "source": "mock",
+        "description": "Light rain possible (mock forecast)"
+      },
+      "schedule": [],
+      "meals": "Mock meal ideas: Fruit breakfast, market lunch, and a local-style dinner.",
+      "daily_cost_cents": 4000
+    }
+  ],
+  "flight": {
+    "id": "jpn-nrt-value",
+    "description": "Return flight Prague–Tokyo, value fare",
+    "outbound_departure_time": "11:20",
+    "return_departure_time": "10:15",
+    "total_cost_cents": 65000
+  },
+  "lodging": {
+    "id": "jpn-center-1",
+    "name": "Asakusa Garden Stay (mock offer)",
+    "area": "center",
+    "travelers_covered": 1,
+    "total_cost_cents": 24000
+  },
+  "cost_breakdown_cents": {
+    "flights": 65000,
+    "lodging": 24000,
+    "activities": 3700,
+    "food": 8400,
+    "local_transport": 3600
+  },
+  "total_cost_cents": 104700,
+  "budget_cents": 150000,
+  "remaining_cents": 45300,
+  "clarification_question": null,
+  "reason": null
+}

@@ -1,0 +1,11 @@
+{
+  "destination": "China",
+  "start_date": "2027-06-12",
+  "end_date": "2027-06-14",
+  "budget": 1200,
+  "preferences": {
+    "pace": "relaxed",
+    "interests": ["walking", "architecture", "nature"],
+    "dietary": ["vegetarian"]
+  }
+}

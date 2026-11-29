@@ -1,0 +1,41 @@
+{
+  "data_notice": "All weather, flight, lodging, attraction and estimate data in this catalog are deterministic mock data, not live information.",
+  "cities": {
+    "japan": {
+      "display_name": "Japan",
+      "weather": ["Mild spring weather (mock forecast)", "Partly sunny (mock forecast)", "Light rain possible (mock forecast)"],
+      "flights": [
+        { "id": "jpn-nrt-value", "description": "Return flight Prague–Tokyo, value fare", "outbound_departure_time": "11:20", "return_departure_time": "10:15", "total_cents_per_traveler": 65000 },
+        { "id": "jpn-hnd-direct", "description": "Return flight Prague–Tokyo, flexible fare", "outbound_departure_time": "09:40", "return_departure_time": "16:30", "total_cents_per_traveler": 73500 }
+      ],
+      "lodging": [
+        { "id": "jpn-center-1", "area": "center", "name": "Asakusa Garden Stay (mock offer)", "max_travelers": 2, "total_cents_per_night": 12000 },
+        { "id": "jpn-outer-1", "area": "outer", "name": "Kichijoji Guest House (mock offer)", "max_travelers": 2, "total_cents_per_night": 7600 }
+      ],
+      "attractions": [
+        { "id": "jpn-museum", "name": "Tokyo National Museum", "interests": ["art", "history", "culture"], "price_cents_per_traveler": 3200, "duration_hours": 3, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "start_hour": 9, "end_hour": 17 },
+        { "id": "jpn-garden", "name": "Shinjuku Gyoen Garden", "interests": ["nature", "walking"], "price_cents_per_traveler": 500, "duration_hours": 2, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "start_hour": 9, "end_hour": 17 },
+        { "id": "jpn-walk", "name": "Asakusa historic district walk", "interests": ["architecture", "culture", "walking", "history"], "price_cents_per_traveler": 0, "duration_hours": 2, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "start_hour": 8, "end_hour": 19 },
+        { "id": "jpn-food", "name": "Mock market food walk", "interests": ["food", "culture"], "price_cents_per_traveler": 1800, "duration_hours": 2, "open_weekdays": [2, 3, 4, 5, 6], "start_hour": 11, "end_hour": 17 }
+      ]
+    },
+    "china": {
+      "display_name": "China",
+      "weather": ["Warm and partly cloudy (mock forecast)", "Sunny with light breeze (mock forecast)", "Cloudy afternoon (mock forecast)"],
+      "flights": [
+        { "id": "chn-pek-value", "description": "Return flight Prague–Beijing, value fare", "outbound_departure_time": "10:35", "return_departure_time": "21:10", "total_cents_per_traveler": 58000 },
+        { "id": "chn-pkx-direct", "description": "Return flight Prague–Beijing, flexible fare", "outbound_departure_time": "08:20", "return_departure_time": "17:55", "total_cents_per_traveler": 68500 }
+      ],
+      "lodging": [
+        { "id": "chn-center-1", "area": "center", "name": "Dongcheng Courtyard Stay (mock offer)", "max_travelers": 2, "total_cents_per_night": 30000 },
+        { "id": "chn-outer-1", "area": "outer", "name": "Haidian Garden Stay (mock offer)", "max_travelers": 2, "total_cents_per_night": 14500 }
+      ],
+      "attractions": [
+        { "id": "chn-forbidden-city", "name": "Forbidden City", "interests": ["history", "art", "architecture", "culture"], "price_cents_per_traveler": 4800, "duration_hours": 3, "open_weekdays": [0, 2, 3, 4, 5, 6], "start_hour": 8, "end_hour": 17 },
+        { "id": "chn-temple", "name": "Temple of Heaven", "interests": ["history", "architecture", "nature"], "price_cents_per_traveler": 3500, "duration_hours": 2, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "start_hour": 8, "end_hour": 17 },
+        { "id": "chn-hutong", "name": "Beijing hutong walk", "interests": ["walking", "architecture", "culture", "history"], "price_cents_per_traveler": 0, "duration_hours": 2, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "start_hour": 8, "end_hour": 19 },
+        { "id": "chn-summer-palace", "name": "Summer Palace", "interests": ["nature", "history", "architecture"], "price_cents_per_traveler": 2500, "duration_hours": 3, "open_weekdays": [0, 2, 3, 4, 5, 6], "start_hour": 8, "end_hour": 17 }
+      ]
+    }
+  }
+}
